@@ -6,7 +6,7 @@ CGVI Lab에서 진행한 인공지능 및 컴퓨터 그래픽스 분야의 논�
 
 | No. | Paper Title | Conference | Materials | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | **SwiftSketch: ...** | SIGGRAPH 2025 | [Survey](./SIGGRAPH_2025_SwiftSketch) | 🔄 Survey Completed / Porting in Progress |
+| 1 | **SwiftSketch: ...** | SIGGRAPH 2025 | [Survey](./SIGGRAPH_2025_SwiftSketch) | ✅ Survey Completed / ✅ Porting Completed Follow-up Research in Progress |
 
 ------
 
